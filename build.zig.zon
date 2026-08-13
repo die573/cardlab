@@ -1,0 +1,22 @@
+.{
+    .name = .cardlab,
+    .version = "0.1.0-alpha.1",
+    .fingerprint = 0x4d5beed4e4cd219e,
+    .minimum_zig_version = "0.16.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "cardlab-core",
+        "cardlab-cli",
+        "cardlab-wasm",
+        "cardlab-web",
+        "docs",
+        "README.md",
+        ".zigversion",
+        "LICENSE.md",
+        "CONTRIBUTING.md",
+        "SECURITY.md",
+        "examples",
+        "CHANGELOG.md",
+    },
+}

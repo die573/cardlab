@@ -1,0 +1,10 @@
+version = 1
+type = "poker_equity"
+name = "aces versus queens-plus"
+seed = 9384729847
+trials = 250000
+hero = "As Ah"
+board = "2c 7d 9h"
+opponent_range = "QQ+"
+opponents = 1
+exact_threshold = 500000

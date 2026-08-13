@@ -1,0 +1,10 @@
+version = 1
+type = "blackjack_rules"
+name = "S17 versus H17"
+seed = 9384729847
+trials = 100000
+policy = "basic"
+first_decks = 6
+second_decks = 6
+first_h17 = false
+second_h17 = true

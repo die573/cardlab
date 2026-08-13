@@ -1,0 +1,8 @@
+.zig-cache/
+zig-out/
+.DS_Store
+Thumbs.db
+*.pdb
+*.obj
+*.exe
+cardlab-web/cardlab.wasm
